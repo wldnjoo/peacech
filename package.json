@@ -1,0 +1,8 @@
+{
+  "name": "peacech-static-copy",
+  "private": true,
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs"
+  }
+}

@@ -1,0 +1,508 @@
+{
+  "pages": 47,
+  "assets": 278,
+  "failures": [
+    {
+      "url": "https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js",
+      "type": "asset",
+      "message": "Command failed: curl.exe -sS -L --fail --retry 1 --connect-timeout 12 --max-time 50 --compressed -A Mozilla/5.0 -w %{http_code}|%{content_type} https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js -o C:\\Users\\pupp",
+      "classification": "resolved-retry"
+    },
+    {
+      "url": "http://peacech.org/css/fonts/xeicon.woff2?v=2.2.0",
+      "type": "asset",
+      "message": "curl: (22) The requested URL returned error: 404\r\n",
+      "classification": "source-404-with-local-fallback"
+    },
+    {
+      "url": "http://peacech.org/css/fonts/xeicon.eot?v=2.2.0",
+      "type": "asset",
+      "message": "curl: (22) The requested URL returned error: 404\r\n",
+      "classification": "source-404-with-local-fallback"
+    },
+    {
+      "url": "http://peacech.org/css/images/controls.png",
+      "type": "asset",
+      "message": "curl: (22) The requested URL returned error: 404\r\n",
+      "classification": "source-404"
+    },
+    {
+      "url": "http://peacech.org/css/images/bx_loader.gif",
+      "type": "asset",
+      "message": "curl: (22) The requested URL returned error: 404\r\n",
+      "classification": "source-404"
+    },
+    {
+      "url": "http://peacech.org/css/fonts/xeicon.eot?",
+      "type": "asset",
+      "message": "curl: (22) The requested URL returned error: 404\r\n",
+      "classification": "source-404-with-local-fallback"
+    },
+    {
+      "url": "http://peacech.org/css/fonts/xeicon.woff?v=2.2.0",
+      "type": "asset",
+      "message": "curl: (22) The requested URL returned error: 404\r\n",
+      "classification": "source-404-with-local-fallback"
+    },
+    {
+      "url": "http://peacech.org/css/fonts/xeicon.svg?v=2.2.0",
+      "type": "asset",
+      "message": "curl: (22) The requested URL returned error: 404\r\n",
+      "classification": "source-404-with-local-fallback"
+    },
+    {
+      "url": "http://peacech.org/css/fonts/xeicon.ttf?v=2.2.0",
+      "type": "asset",
+      "message": "curl: (22) The requested URL returned error: 404\r\n",
+      "classification": "source-404-with-local-fallback"
+    },
+    {
+      "url": "http://peacech.org/css/img/icon_comment.png",
+      "type": "asset",
+      "message": "curl: (22) The requested URL returned error: 404\r\n",
+      "classification": "source-404"
+    },
+    {
+      "url": "http://peacech.org/css/img/icon_view.png",
+      "type": "asset",
+      "message": "curl: (22) The requested URL returned error: 404\r\n",
+      "classification": "source-404"
+    },
+    {
+      "url": "http://peacech.org/css/img/close_btn.png",
+      "type": "asset",
+      "message": "curl: (22) The requested URL returned error: 404\r\n",
+      "classification": "source-404"
+    },
+    {
+      "url": "http://peacech.org/css/img/icon_bad.png",
+      "type": "asset",
+      "message": "curl: (22) The requested URL returned error: 404\r\n",
+      "classification": "source-404"
+    },
+    {
+      "url": "http://peacech.org/css/img/icon_good.png",
+      "type": "asset",
+      "message": "curl: (22) The requested URL returned error: 404\r\n",
+      "classification": "source-404"
+    },
+    {
+      "url": "http://peacech.org/css/img/cmt_btn.png",
+      "type": "asset",
+      "message": "curl: (22) The requested URL returned error: 404\r\n",
+      "classification": "source-404"
+    },
+    {
+      "url": "http://peacech.org/img/main/point.png",
+      "type": "asset",
+      "message": "curl: (22) The requested URL returned error: 404\r\n",
+      "classification": "source-404"
+    },
+    {
+      "url": "http://peacech.org/img/main/click_kakao.jpg",
+      "type": "asset",
+      "message": "curl: (22) The requested URL returned error: 404\r\n",
+      "classification": "source-404"
+    },
+    {
+      "url": "http://peacech.org/img/main/allMenu_bg.png",
+      "type": "asset",
+      "message": "curl: (22) The requested URL returned error: 404\r\n",
+      "classification": "source-404"
+    },
+    {
+      "url": "http://peacech.org/img/sub/ico_note.png",
+      "type": "asset",
+      "message": "curl: (22) The requested URL returned error: 404\r\n",
+      "classification": "source-404"
+    },
+    {
+      "url": "http://peacech.org/css/img/icon_arw_toleft.gif",
+      "type": "asset",
+      "message": "curl: (22) The requested URL returned error: 404\r\n",
+      "classification": "source-404"
+    },
+    {
+      "url": "http://peacech.org/fonts/fontawesome-webfont.eot?v=4.2.0",
+      "type": "asset",
+      "message": "curl: (22) The requested URL returned error: 404\r\n",
+      "classification": "source-404-with-local-fallback"
+    },
+    {
+      "url": "http://peacech.org/fonts/fontawesome-webfont.ttf?v=4.2.0",
+      "type": "asset",
+      "message": "curl: (22) The requested URL returned error: 404\r\n",
+      "classification": "source-404-with-local-fallback"
+    },
+    {
+      "url": "http://peacech.org/fonts/fontawesome-webfont.svg?v=4.2.0",
+      "type": "asset",
+      "message": "curl: (22) The requested URL returned error: 404\r\n",
+      "classification": "source-404-with-local-fallback"
+    },
+    {
+      "url": "http://peacech.org/fonts/fontawesome-webfont.woff?v=4.2.0",
+      "type": "asset",
+      "message": "curl: (22) The requested URL returned error: 404\r\n",
+      "classification": "source-404-with-local-fallback"
+    },
+    {
+      "url": "http://peacech.org/fonts/fontawesome-webfont.eot?",
+      "type": "asset",
+      "message": "curl: (22) The requested URL returned error: 404\r\n",
+      "classification": "source-404-with-local-fallback"
+    },
+    {
+      "url": "http://peacech.org/fonts/Poppins/Poppins-ExtraBold.eot",
+      "type": "asset",
+      "message": "curl: (22) The requested URL returned error: 404\r\n",
+      "classification": "source-404"
+    },
+    {
+      "url": "http://peacech.org/fonts/Poppins/Poppins-Black.eot",
+      "type": "asset",
+      "message": "curl: (22) The requested URL returned error: 404\r\n",
+      "classification": "source-404"
+    },
+    {
+      "url": "http://peacech.org/fonts/xeicon.otf",
+      "type": "asset",
+      "message": "curl: (22) The requested URL returned error: 404\r\n",
+      "classification": "source-404-with-local-fallback"
+    }
+  ],
+  "resolved": [
+    "Swiper CDN script retried successfully",
+    "XEIcon CSS paths corrected to downloaded original fonts",
+    "Font Awesome fonts restored from the original linked CDN"
+  ],
+  "retainedPages": 15,
+  "boardSamples": {
+    "gallery": "bbs/gallery-post-19.html",
+    "news": "bbs/news-post-20.html"
+  },
+  "removedBoardPages": 32,
+  "removedBoardAttachments": 45,
+  "currentStructure": {
+    "pages": 10,
+    "sharedFragments": [
+      "includes/header.html",
+      "includes/footer.html",
+      "includes/quick.html"
+    ],
+    "includeMethod": "HTTP fetch; generated cache for file://",
+    "removedUnusedScripts": 17,
+    "removedUnusedLibraryStylesheets": 4,
+    "removedOrphanAssets": 35,
+    "localReferenceErrors": 0
+  },
+  "unlinkedPageCleanup": {
+    "removedPages": [
+      "sub/sub01_01.html",
+      "sub/sub01_02.html",
+      "sub/sub01_03.html",
+      "sub/sub01_04.html",
+      "sub/sub04_01.html"
+    ],
+    "remainingPages": 10,
+    "removedAssets": [
+      "img/sub/history01.jpg",
+      "img/sub/img_sub01.jpg",
+      "img/sub/img_sub01_bg.jpg",
+      "img/sub/info01.jpg",
+      "img/sub/info02.jpg",
+      "img/sub/info03.jpg",
+      "shop/img/no_image.gif"
+    ],
+    "removedFolders": [
+      "shop/img",
+      "shop"
+    ],
+    "retiredClasses": [
+      "greetings",
+      "info",
+      "on",
+      "history_img",
+      "location",
+      "box",
+      "map_wrap"
+    ],
+    "missing": []
+  },
+  "fontCleanup": {
+    "date": "2026-11-26",
+    "keptFaces": [
+      {
+        "family": "Noto Sans KR",
+        "weight": "400",
+        "style": "normal",
+        "file": "css\\base.css",
+        "source": "fonts/NotoSans-Regular.woff2"
+      },
+      {
+        "family": "Noto Sans KR",
+        "weight": "700",
+        "style": "normal",
+        "file": "css\\base.css",
+        "source": "fonts/NotoSans-Bold.woff2"
+      },
+      {
+        "family": "Pretendard",
+        "weight": "400",
+        "style": "normal",
+        "file": "css\\base.css",
+        "source": "fonts/Pretendard-Regular.woff2"
+      },
+      {
+        "family": "Pretendard",
+        "weight": "500",
+        "style": "normal",
+        "file": "css\\base.css",
+        "source": "fonts/Pretendard-Medium.woff2"
+      },
+      {
+        "family": "Pretendard",
+        "weight": "600",
+        "style": "normal",
+        "file": "css\\base.css",
+        "source": "fonts/Pretendard-SemiBold.woff2"
+      },
+      {
+        "family": "Pretendard",
+        "weight": "700",
+        "style": "normal",
+        "file": "css\\base.css",
+        "source": "fonts/Pretendard-Bold.woff2"
+      },
+      {
+        "family": "Pretendard",
+        "weight": "800",
+        "style": "normal",
+        "file": "css\\base.css",
+        "source": "fonts/Pretendard-ExtraBold.woff2"
+      },
+      {
+        "family": "xeicon",
+        "weight": "400",
+        "style": "normal",
+        "file": "css\\base.css",
+        "source": "fonts/xeicon.woff2"
+      },
+      {
+        "family": "Binggrae2",
+        "weight": "700",
+        "style": "normal",
+        "file": "css\\base.css",
+        "source": "fonts/Binggrae2-Bold.woff2"
+      },
+      {
+        "family": "Noto Sans KR",
+        "weight": "400",
+        "style": "normal",
+        "file": "assets\\external\\fonts.googleapis.com\\ec6c4aaaeb-css.css",
+        "source": "assets/external/fonts.gstatic.com/2d6150b991-PbyxFmXiEBPT4ITbgNA5Cgms3VYcOA-vvnIzzuoySLPg9A.ttf"
+      }
+    ],
+    "removedFaces": [
+      {
+        "family": "Noto Sans KR",
+        "weight": "300",
+        "file": "css\\base.css"
+      },
+      {
+        "family": "Noto Sans KR",
+        "weight": "500",
+        "file": "css\\base.css"
+      },
+      {
+        "family": "Poppins",
+        "weight": "100",
+        "file": "css\\base.css"
+      },
+      {
+        "family": "Poppins",
+        "weight": "200",
+        "file": "css\\base.css"
+      },
+      {
+        "family": "Poppins",
+        "weight": "300",
+        "file": "css\\base.css"
+      },
+      {
+        "family": "Poppins",
+        "weight": "400",
+        "file": "css\\base.css"
+      },
+      {
+        "family": "Poppins",
+        "weight": "500",
+        "file": "css\\base.css"
+      },
+      {
+        "family": "Poppins",
+        "weight": "600",
+        "file": "css\\base.css"
+      },
+      {
+        "family": "Poppins",
+        "weight": "700",
+        "file": "css\\base.css"
+      },
+      {
+        "family": "Poppins",
+        "weight": "800",
+        "file": "css\\base.css"
+      },
+      {
+        "family": "Poppins",
+        "weight": "900",
+        "file": "css\\base.css"
+      },
+      {
+        "family": "Pretendard",
+        "weight": "100",
+        "file": "css\\base.css"
+      },
+      {
+        "family": "Pretendard",
+        "weight": "200",
+        "file": "css\\base.css"
+      },
+      {
+        "family": "Pretendard",
+        "weight": "300",
+        "file": "css\\base.css"
+      },
+      {
+        "family": "Pretendard",
+        "weight": "900",
+        "file": "css\\base.css"
+      },
+      {
+        "family": "Binggrae2",
+        "weight": "400",
+        "file": "css\\base.css"
+      },
+      {
+        "family": "koh",
+        "weight": "400",
+        "file": "css\\default_shop.css"
+      },
+      {
+        "family": "FontAwesome",
+        "weight": "400",
+        "file": "css\\font-awesome.min.css"
+      },
+      {
+        "family": "xeicon",
+        "weight": "400",
+        "file": "css\\xeicon.min.css",
+        "duplicate": true
+      },
+      {
+        "family": "swiper-icons",
+        "weight": "400",
+        "file": "assets\\external\\cdn.jsdelivr.net\\ad3413e198-swiper-bundle.min.css"
+      }
+    ],
+    "removedFiles": [
+      "fonts/Binggrae2-Bold.woff",
+      "fonts/Binggrae2.woff",
+      "fonts/Binggrae2.woff2",
+      "fonts/fontawesome-webfont.eot",
+      "fonts/fontawesome-webfont.svg",
+      "fonts/fontawesome-webfont.ttf",
+      "fonts/fontawesome-webfont.woff",
+      "fonts/KOHIBaeum.ttf",
+      "fonts/NotoSans-Bold.otf",
+      "fonts/NotoSans-Bold.woff",
+      "fonts/NotoSans-Light.otf",
+      "fonts/NotoSans-Light.woff",
+      "fonts/NotoSans-Light.woff2",
+      "fonts/NotoSans-Medium.otf",
+      "fonts/NotoSans-Medium.woff",
+      "fonts/NotoSans-Medium.woff2",
+      "fonts/NotoSans-Regular.otf",
+      "fonts/NotoSans-Regular.woff",
+      "fonts/Poppins-Black.ttf",
+      "fonts/Poppins-Black.woff",
+      "fonts/Poppins-Black.woff2",
+      "fonts/Poppins-Bold.eot",
+      "fonts/Poppins-Bold.ttf",
+      "fonts/Poppins-Bold.woff",
+      "fonts/Poppins-Bold.woff2",
+      "fonts/Poppins-ExtraBold.ttf",
+      "fonts/Poppins-ExtraBold.woff",
+      "fonts/Poppins-ExtraBold.woff2",
+      "fonts/Poppins-ExtraLight.eot",
+      "fonts/Poppins-ExtraLight.ttf",
+      "fonts/Poppins-ExtraLight.woff",
+      "fonts/Poppins-ExtraLight.woff2",
+      "fonts/Poppins-Light.eot",
+      "fonts/Poppins-Light.ttf",
+      "fonts/Poppins-Light.woff",
+      "fonts/Poppins-Light.woff2",
+      "fonts/Poppins-Medium.eot",
+      "fonts/Poppins-Medium.ttf",
+      "fonts/Poppins-Medium.woff",
+      "fonts/Poppins-Medium.woff2",
+      "fonts/Poppins-Regular.eot",
+      "fonts/Poppins-Regular.ttf",
+      "fonts/Poppins-Regular.woff",
+      "fonts/Poppins-Regular.woff2",
+      "fonts/Poppins-SemiBold.eot",
+      "fonts/Poppins-SemiBold.ttf",
+      "fonts/Poppins-SemiBold.woff",
+      "fonts/Poppins-SemiBold.woff2",
+      "fonts/Poppins-Thin.eot",
+      "fonts/Poppins-Thin.ttf",
+      "fonts/Poppins-Thin.woff",
+      "fonts/Poppins-Thin.woff2",
+      "fonts/Pretendard-Black.otf",
+      "fonts/Pretendard-Black.ttf",
+      "fonts/Pretendard-Black.woff",
+      "fonts/Pretendard-Black.woff2",
+      "fonts/Pretendard-Bold.otf",
+      "fonts/Pretendard-Bold.ttf",
+      "fonts/Pretendard-Bold.woff",
+      "fonts/Pretendard-ExtraBold.otf",
+      "fonts/Pretendard-ExtraBold.ttf",
+      "fonts/Pretendard-ExtraBold.woff",
+      "fonts/Pretendard-ExtraLight.otf",
+      "fonts/Pretendard-ExtraLight.ttf",
+      "fonts/Pretendard-ExtraLight.woff",
+      "fonts/Pretendard-ExtraLight.woff2",
+      "fonts/Pretendard-Light.otf",
+      "fonts/Pretendard-Light.ttf",
+      "fonts/Pretendard-Light.woff",
+      "fonts/Pretendard-Light.woff2",
+      "fonts/Pretendard-Medium.otf",
+      "fonts/Pretendard-Medium.ttf",
+      "fonts/Pretendard-Medium.woff",
+      "fonts/Pretendard-Regular.otf",
+      "fonts/Pretendard-Regular.ttf",
+      "fonts/Pretendard-Regular.woff",
+      "fonts/Pretendard-SemiBold.otf",
+      "fonts/Pretendard-SemiBold.ttf",
+      "fonts/Pretendard-SemiBold.woff",
+      "fonts/Pretendard-Thin.otf",
+      "fonts/Pretendard-Thin.ttf",
+      "fonts/Pretendard-Thin.woff",
+      "fonts/Pretendard-Thin.woff2",
+      "fonts/xeicon.ttf",
+      "fonts/xeicon.woff"
+    ],
+    "removedBytes": 68434517,
+    "changedCss": [
+      "css\\base.css",
+      "css\\default_shop.css",
+      "css\\font-awesome.min.css",
+      "css\\xeicon.min.css",
+      "assets\\external\\cdn.jsdelivr.net\\ad3413e198-swiper-bundle.min.css"
+    ],
+    "validatedViews": 20,
+    "renderedFontsUnchanged": true,
+    "textMetricsUnchanged": true
+  }
+}
