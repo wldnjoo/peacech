@@ -1,0 +1,244 @@
+@media (min-width: 1001px) {
+  #total_m_lay {
+    display: none;
+  }
+}
+@media (max-width: 1500px) {
+  #gnb .gnb_1dli {
+    padding: 0px 30px;
+  }
+}
+@media (max-width: 1400px) {
+  .sConBox {
+    width: 96%;
+    margin: 0px auto;
+  }
+  div#bo_list,
+  section#bo_w,
+  article#bo_v,
+  #smb_my,
+  #sod_fin,
+  #sod_v,
+  #sod_frm,
+  #sod_fin {
+    width: 96% !important;
+  }
+  div#bo_gall,
+  div#sct,
+  #sit {
+    margin: 0px auto;
+    padding: 40px 0px 90px;
+    width: 96% !important;
+  }
+  #bo_v {
+    padding: 20px;
+  }
+  #bo_sch .sch_input {
+    width: 60%;
+  }
+  #bo_sch {
+    width: 100%;
+  }
+}
+@media (max-width: 768px) {
+  .sVisual > div p {
+    font-size: 25px;
+  }
+}
+@media (max-width: 650px) {
+  div#bo_gall,
+  div#sct,
+  #sit {
+    padding-top: 0px;
+  }
+  .sVisual {
+    height: 200px;
+  }
+}
+@media (max-width: 600px) {
+  #bo_v_title .bo_v_tit {
+    font-size: 22px;
+    word-break: keep-all;
+    margin: 15px 0px 0px;
+    line-height: 28px;
+  }
+  #bo_v_title {
+    margin-bottom: 0px;
+  }
+  #bo_v {
+    padding: 15px;
+  }
+  #bo_v_con {
+    min-height: 160px;
+  }
+  .bo_v_com {
+    margin: 10px 0px;
+  }
+  #bo_sch {
+    width: 100%;
+  }
+  #bo_sch .sch_input {
+    width: 58%;
+    padding-left: 5px;
+  }
+  #bo_sch select {
+    margin: 9px 0px 9px 5px;
+  }
+  .tbl_head01 td {
+    padding: 25px 15px;
+  }
+  #bo_list .td_datetime {
+    display: none;
+  }
+  .tbl_head01 thead th {
+    padding: 12px 0px;
+  }
+  .sConBox h2 {
+    font-size: 22px;
+    margin-bottom: 15px;
+  }
+  .privateD {
+    padding: 25px;
+  }
+}
+@media (max-width: 452px) {
+  .bo_v_com {
+    margin: 3px 0px 10px;
+  }
+  .bo_v_com li {
+    margin-left: 0px;
+    margin-right: 5px;
+  }
+}
+@media (max-width: 430px) {
+  #ft .ft_tex {
+    font-size: 12px;
+  }
+}
+@media (max-width: 400px) {
+  .m_tnb {
+    text-align: left;
+  }
+  #total_m_lay {
+    padding: 0px 5.5%;
+  }
+  .btnMenuClose {
+    background: none;
+    top: 0px;
+    right: 0px;
+  }
+  .btnMenuClose::before,
+  .btnMenuClose::after {
+    background-color: rgb(0, 0, 0);
+  }
+  .m_tnb {
+    padding-bottom: 20px;
+  }
+  .total_m > ul > li {
+    font-size: 16px !important;
+  }
+  #bo_sch select {
+    width: 90px;
+  }
+  #bo_sch .sch_input {
+    width: 50%;
+  }
+}
+@media (max-width: 1100px) {
+  #ft .ft_tex {
+    clear: both;
+    width: 100%;
+  }
+}
+@media (max-width: 562px) {
+  div#bo_list,
+  div#bo_gall,
+  div#sct,
+  div#sit {
+    padding: 0px 0px 40px !important;
+  }
+}
+@media (max-width: 1600px) {
+  .mvswiper .txt {
+    left: 110px;
+  }
+  .mvswiper .txt h3 {
+    font-size: 60px;
+  }
+  #main_con01 .swiper-horizontal > .swiper-pagination-bullets,
+  #main_con01 .swiper-pagination-bullets.swiper-pagination-horizontal,
+  #main_con01 .swiper-pagination-custom,
+  #main_con01 .swiper-pagination-fraction {
+    bottom: 35%;
+    left: 110px;
+    margin-left: 0px;
+  }
+}
+@media (max-width: 1420px) {
+  .swiper.garlic {
+    width: 100%;
+    margin: 0px auto;
+    overflow: hidden;
+  }
+  .swiper.garlic .swiper-slide {
+    text-align: left;
+  }
+  .swiper.garlic .swiper-slide-next {
+    margin-right: 0px;
+  }
+  .swiper.garlic .swiper-slide figure {
+    width: 100%;
+    border-radius: 20px;
+    overflow: hidden;
+    transition:
+      transform 0.4s,
+      opacity 0.4s;
+    transform-origin: center bottom;
+  }
+  .swiper.garlic .swiper-slide figure img {
+    width: 100%;
+  }
+  .swiper.garlic .swiper-slide-active figure {
+    transform: scale(1) translateX(0px);
+  }
+  .swiper.garlic .swiper-slide-next figure {
+    transform: scale(1) translateX(0px);
+  }
+  .swiper.garlic .swiper-slide-next + .swiper-slide figure {
+    transform: scale(1);
+  }
+}
+@media (max-width: 1280px) {
+  #main_con01 {
+    padding: 0px;
+  }
+  .mvswiper .txt h3 {
+    font-size: 45px;
+  }
+}
+@media (max-width: 1024px) {
+  .mvswiper .txt {
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+  }
+  .mvswiper .txt h3 {
+    text-align: center;
+    text-shadow: rgba(0, 0, 0, 0.5) 0px 0px 10px;
+  }
+  #main_con01 .swiper-horizontal > .swiper-pagination-bullets,
+  #main_con01 .swiper-pagination-bullets.swiper-pagination-horizontal,
+  #main_con01 .swiper-pagination-custom,
+  #main_con01 .swiper-pagination-fraction {
+    bottom: 7%;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 768px) {
+  .wrap {
+    width: calc(100% - 32px);
+  }
+}
+

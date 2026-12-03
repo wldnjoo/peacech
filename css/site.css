@@ -1,0 +1,8 @@
+#total_m_lay {
+  transition: right 0.2s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+#bo_v_atc img {
+  max-width: 100%;
+  height: auto;
+}
